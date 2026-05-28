@@ -4,7 +4,6 @@ import {
   X, Menu, Check, ChevronDown, Scissors
 } from 'lucide-react';
 
-import { useState, useEffect, useRef } from "react";
 
 // ─────────────────────────────────────────────
 // REAL IMAGES — Barber Shop WM (embedded base64)
@@ -35,10 +34,6 @@ const REAL_IMGS = {
 };
 
 
-import {
-  Instagram, Phone, MapPin, Clock, Star, ArrowRight,
-  X, Menu, Check, ChevronDown, Scissors
-} from "lucide-react";
 
 // ─────────────────────────────────────────────
 // HOOK — Scroll Reveal
